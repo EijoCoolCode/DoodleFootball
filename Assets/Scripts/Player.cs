@@ -18,8 +18,9 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        RaycastHit2D hit = Physics2D.Raycast(_GroundCheckTransform.position, Vector2.down, 0.1f);
         float ySpeed = _rb.velocity.y;
-        if (Input.GetButton("Jump" + _PlayerNumber))
+        if (Input.GetButton("Jump" + _PlayerNumber) && hit.collider != null) 
         {
             ySpeed = _JumpSpeed;
         }

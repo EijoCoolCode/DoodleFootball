@@ -686,6 +686,7 @@ GameObject:
   - component: {fileID: 666640566}
   - component: {fileID: 666640569}
   - component: {fileID: 666640568}
+  - component: {fileID: 666640570}
   m_Layer: 0
   m_Name: Football
   m_TagString: Untagged
@@ -822,6 +823,18 @@ CircleCollider2D:
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
   m_Radius: 1.085
+--- !u!114 &666640570
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 666640563}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9596eeb6828cfd4aa67804e428bab5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &698015670
 GameObject:
   m_ObjectHideFlags: 0
@@ -1379,6 +1392,10 @@ PrefabInstance:
       propertyPath: goalImage
       value: 
       objectReference: {fileID: 2068539356}
+    - target: {fileID: 3476979346482483937, guid: 5e8f50746e642451195a457587219f27, type: 3}
+      propertyPath: _EnemyScoreText
+      value: 
+      objectReference: {fileID: 763302890}
     - target: {fileID: 4753455928976091358, guid: 5e8f50746e642451195a457587219f27, type: 3}
       propertyPath: m_Name
       value: GoalLeft
@@ -2190,6 +2207,10 @@ PrefabInstance:
       propertyPath: goalImage
       value: 
       objectReference: {fileID: 2068539356}
+    - target: {fileID: 3476979346482483937, guid: 5e8f50746e642451195a457587219f27, type: 3}
+      propertyPath: _EnemyScoreText
+      value: 
+      objectReference: {fileID: 292586354}
     - target: {fileID: 4753455928976091358, guid: 5e8f50746e642451195a457587219f27, type: 3}
       propertyPath: m_Name
       value: GoalRight
